@@ -1,0 +1,7 @@
+Parte 1 — Complete as frases
+
+_Let_ é usado para criar uma variável que pode ter seu valor alterado depois.
+
+_Const_ é usado para criar um valor que nunca pode ser mudado.
+
+_Var_ é uma forma antiga de criar variáveis e deve ser evitada.
